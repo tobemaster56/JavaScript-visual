@@ -1,0 +1,5 @@
+{
+  "name": "JavaScript Event Loop Simulator",
+  "description": "An interactive game to learn and visualize the JavaScript Event Loop, Call Stack, Task Queue, Microtask Queue, and Web APIs.",
+  "requestFramePermissions": []
+}
